@@ -127,4 +127,67 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/coinbase/es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/coinbase/en/"/>
   </url>
+  <url>
+    <loc>https://bipview.com/ajuda/binance/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/binance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/binance/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/binance/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/binance/es/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/binance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/binance/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/binance/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/binance/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/binance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/binance/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/binance/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/okx/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/okx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/okx/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/okx/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/okx/es/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/okx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/okx/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/okx/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/okx/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/okx/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/okx/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/okx/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/bybit/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/bybit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/bybit/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/bybit/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/bybit/es/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/bybit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/bybit/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/bybit/en/"/>
+  </url>
+  <url>
+    <loc>https://bipview.com/ajuda/bybit/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bipview.com/ajuda/bybit/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bipview.com/ajuda/bybit/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bipview.com/ajuda/bybit/en/"/>
+  </url>
 </urlset>
