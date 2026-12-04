@@ -1,0 +1,11 @@
+# BipView - onde avisar de uma falha de seguranca (RFC 9116).
+# Achou uma falha no site bipview.com? Escreva para o contato abaixo, com os passos para reproduzir.
+# Nos testes, use so a sua propria conta: nunca dados de outros clientes. Respondemos em portugues ou ingles.
+#
+# BipView - where to report a security issue (RFC 9116).
+# Found an issue on the bipview.com website? Write to the contact below with the steps to reproduce.
+# Test only with your own account, never with other customers' data. We answer in Portuguese or English.
+Contact: mailto:contato@bipview.com
+Expires: 2027-10-20T03:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://bipview.com/.well-known/security.txt
