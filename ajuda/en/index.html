@@ -53,8 +53,10 @@ main .wrap code{font-family:Consolas,'Courier New',monospace;font-size:.92em;bac
 .aj-tab th{color:#fff}
 .aj-tab td{color:#e6e7e9}
 .aj-atualizado{color:var(--cinza);font-size:13px;margin-top:40px}
+.do-app .aj-fora-do-app{display:none}
 </style>
-<!-- BIPVIEW-MEDICAO modo=consentido gerado=2026-12-03 por=site/medicao.py — NAO EDITAR A MAO -->
+<script>(function(){var d=document.documentElement,k="bv-do-app",m=location.hash==="#app";try{if(m)sessionStorage.setItem(k,"1");m=m||sessionStorage.getItem(k)==="1"}catch(e){}if(m)d.className+=" do-app"})();</script>
+<!-- BIPVIEW-MEDICAO modo=consentido gerado=2026-12-05 por=site/medicao.py — NAO EDITAR A MAO -->
 
 <!-- 1) Consent Mode v2 — negado por padrão, para todo mundo, antes de qualquer tag -->
 <script>
@@ -247,7 +249,7 @@ document.addEventListener('DOMContentLoaded', function () {
     </div>
     <div>
       <h4>Product</h4>
-      <ul><li><a href="/en/#seguranca">Security</a></li><li><a href="/en/#para-quem">Who it's for</a></li><li><a href="/en/#planos">Plans</a></li><li><a href="/en/#faq">Questions</a></li></ul>
+      <ul><li><a href="/en/#seguranca">Security</a></li><li><a href="/en/#para-quem">Who it's for</a></li><li class="aj-fora-do-app"><a href="/en/#planos">Plans</a></li><li><a href="/en/#faq">Questions</a></li></ul>
     </div>
     <div>
       <h4>Company</h4>
