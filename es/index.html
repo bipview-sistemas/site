@@ -165,12 +165,11 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <!-- /BIPVIEW-MEDICAO -->
-<style>/* 07/12/2026 (MKT S21): o cartao do Premium saiu ate a Apple aprovar a 2.0.0; com dois planos, a grade centraliza */
+<style>
 .planos{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
 @media(max-width:900px){.planos{grid-template-columns:1fr}}
 </style>
-<script>/* 07/12/2026 (MKT S21, pedido do PRODUTO S35 para o reenvio do build 8, regra 3.1.1 da Apple): no iPhone e no iPad
-o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web e android); fica o da App Store. */
+<script>
 (function(){var n=navigator,u=n.userAgent||"";if(/iPhone|iPad|iPod/.test(u)||(n.platform==="MacIntel"&&n.maxTouchPoints>1)){document.documentElement.className+=" ios";var s=document.createElement("style");s.textContent='.ios [data-loja="web"],.ios [data-loja="android"]{display:none!important}';document.head.appendChild(s)}})();
 </script>
 
@@ -244,7 +243,7 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
   </div>
 </section>
 
-<!-- ============================ UMA CONTA, NO CELULAR E NA WEB (28/10, pedido do Denis; 29/10: "multi channel Celular e Web", nao tres telas) ============================ -->
+<!-- ============================ UMA CONTA, NO CELULAR E NA WEB ============================ -->
 <section id="multitela">
   <div class="wrap">
     <span class="eyebrow">Celular y web</span>
@@ -376,7 +375,6 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
         </ul>
         <a class="btn btn-p" href="#app">Descargar gratis — 14 días del plan PRUEBA</a>
       </div>
-      <!-- PREMIUM-EM-BREVE fora ate a Apple aprovar a 2.0.0 (07/12/2026, MKT S21, pedido do PRODUTO S35 com o sim do Denis). O cartao guardado: _build/guardado__cartao-premium__2026-12-07.html -->
     </div>
     <p class="planos-nota">En las tiendas (Google Play y App Store), el cobro es en la moneda que muestra la tienda; en el navegador, también en iPhone, es con tarjeta y en reales, en Mensual o Anualidad. Las 12 cuotas existen solo en Google Play y solo en Brasil. En Mensual y Anualidad, cancela cuando quieras — el acceso sigue hasta el fin del período pagado; en las 12 cuotas, el compromiso es de 12 pagos. Oficinas y socios: <a href="#parceiros">mira el programa</a>.</p>
   </div>

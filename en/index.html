@@ -165,12 +165,11 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <!-- /BIPVIEW-MEDICAO -->
-<style>/* 07/12/2026 (MKT S21): o cartao do Premium saiu ate a Apple aprovar a 2.0.0; com dois planos, a grade centraliza */
+<style>
 .planos{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
 @media(max-width:900px){.planos{grid-template-columns:1fr}}
 </style>
-<script>/* 07/12/2026 (MKT S21, pedido do PRODUTO S35 para o reenvio do build 8, regra 3.1.1 da Apple): no iPhone e no iPad
-o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web e android); fica o da App Store. */
+<script>
 (function(){var n=navigator,u=n.userAgent||"";if(/iPhone|iPad|iPod/.test(u)||(n.platform==="MacIntel"&&n.maxTouchPoints>1)){document.documentElement.className+=" ios";var s=document.createElement("style");s.textContent='.ios [data-loja="web"],.ios [data-loja="android"]{display:none!important}';document.head.appendChild(s)}})();
 </script>
 
@@ -244,7 +243,7 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
   </div>
 </section>
 
-<!-- ============================ UMA CONTA, NO CELULAR E NA WEB (28/10, pedido do Denis; 29/10: "multi channel Celular e Web", nao tres telas) ============================ -->
+<!-- ============================ UMA CONTA, NO CELULAR E NA WEB ============================ -->
 <section id="multitela">
   <div class="wrap">
     <span class="eyebrow">Phone and web</span>
@@ -376,7 +375,6 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
         </ul>
         <a class="btn btn-p" href="#app">Download free — 14 days of the TRIAL plan</a>
       </div>
-      <!-- PREMIUM-EM-BREVE fora ate a Apple aprovar a 2.0.0 (07/12/2026, MKT S21, pedido do PRODUTO S35 com o sim do Denis). O cartao guardado: _build/guardado__cartao-premium__2026-12-07.html -->
     </div>
     <p class="planos-nota">In the stores (Google Play and the App Store), you pay in the currency the store shows; in the browser, iPhone included, billing is by card and in Brazilian reais, Monthly or Yearly. The 12-installment plan exists only on Google Play and only in Brazil. On Monthly and Yearly, cancel whenever you want — access lasts until the end of the paid period; the 12-installment plan is a 12-payment commitment. Firms and partners: <a href="#parceiros">see the program</a>.</p>
   </div>

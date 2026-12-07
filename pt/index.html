@@ -165,12 +165,11 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <!-- /BIPVIEW-MEDICAO -->
-<style>/* 07/12/2026 (MKT S21): o cartao do Premium saiu ate a Apple aprovar a 2.0.0; com dois planos, a grade centraliza */
+<style>
 .planos{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
 @media(max-width:900px){.planos{grid-template-columns:1fr}}
 </style>
-<script>/* 07/12/2026 (MKT S21, pedido do PRODUTO S35 para o reenvio do build 8, regra 3.1.1 da Apple): no iPhone e no iPad
-o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web e android); fica o da App Store. */
+<script>
 (function(){var n=navigator,u=n.userAgent||"";if(/iPhone|iPad|iPod/.test(u)||(n.platform==="MacIntel"&&n.maxTouchPoints>1)){document.documentElement.className+=" ios";var s=document.createElement("style");s.textContent='.ios [data-loja="web"],.ios [data-loja="android"]{display:none!important}';document.head.appendChild(s)}})();
 </script>
 
@@ -244,7 +243,7 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
   </div>
 </section>
 
-<!-- ============================ UMA CONTA, NO CELULAR E NA WEB (28/10, pedido do Denis; 29/10: "multi channel Celular e Web", nao tres telas) ============================ -->
+<!-- ============================ UMA CONTA, NO CELULAR E NA WEB ============================ -->
 <section id="multitela">
   <div class="wrap">
     <span class="eyebrow">Celular e web</span>
@@ -376,7 +375,6 @@ o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web 
         </ul>
         <a class="btn btn-p" href="#app">Baixar grátis · 14 dias do plano TESTE</a>
       </div>
-      <!-- PREMIUM-EM-BREVE fora ate a Apple aprovar a 2.0.0 (07/12/2026, MKT S21, pedido do PRODUTO S35 com o sim do Denis). O cartao guardado: _build/guardado__cartao-premium__2026-12-07.html -->
     </div>
     <p class="planos-nota">Preços em reais. No app do celular, a cobrança é pela loja: Google Play ou App Store; no navegador, é no cartão, em Mensal ou Anualidade. O 12× é só na Google Play. No Mensal e na Anualidade, cancele quando quiser — o acesso continua até o fim do período pago; no 12×, o compromisso é de 12 parcelas. Escritórios e parceiros: <a href="#parceiros">veja o programa</a>.</p>
   </div>
