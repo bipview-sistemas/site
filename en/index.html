@@ -165,6 +165,14 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <!-- /BIPVIEW-MEDICAO -->
+<style>/* 07/12/2026 (MKT S21): o cartao do Premium saiu ate a Apple aprovar a 2.0.0; com dois planos, a grade centraliza */
+.planos{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
+@media(max-width:900px){.planos{grid-template-columns:1fr}}
+</style>
+<script>/* 07/12/2026 (MKT S21, pedido do PRODUTO S35 para o reenvio do build 8, regra 3.1.1 da Apple): no iPhone e no iPad
+o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web e android); fica o da App Store. */
+(function(){var n=navigator,u=n.userAgent||"";if(/iPhone|iPad|iPod/.test(u)||(n.platform==="MacIntel"&&n.maxTouchPoints>1)){document.documentElement.className+=" ios";var s=document.createElement("style");s.textContent='.ios [data-loja="web"],.ios [data-loja="android"]{display:none!important}';document.head.appendChild(s)}})();
+</script>
 
     <link rel="alternate" hreflang="pt" href="https://bipview.com/pt/index.html">
     <link rel="alternate" hreflang="es" href="https://bipview.com/es/index.html">
@@ -368,19 +376,7 @@ document.addEventListener('DOMContentLoaded', function () {
         </ul>
         <a class="btn btn-p" href="#app">Download free — 14 days of the TRIAL plan</a>
       </div>
-      <div class="plano">
-        <div class="nome">Premium</div>
-        <div class="preco">Coming soon</div>
-        <div class="anual">the full tax year, without leaving the app</div>
-        <ul>
-          <li>Unlimited sources</li>
-          <li>Updates 6× a day + “Sync now” every 5 minutes</li>
-          <li>Everything in Pro</li>
-          <li>Analytics</li>
-          <li>Priority on new connectors</li>
-        </ul>
-        <a class="btn btn-g" href="#app">Start today, free</a>
-      </div>
+      <!-- PREMIUM-EM-BREVE fora ate a Apple aprovar a 2.0.0 (07/12/2026, MKT S21, pedido do PRODUTO S35 com o sim do Denis). O cartao guardado: _build/guardado__cartao-premium__2026-12-07.html -->
     </div>
     <p class="planos-nota">In the stores (Google Play and the App Store), you pay in the currency the store shows; in the browser, iPhone included, billing is by card and in Brazilian reais, Monthly or Yearly. The 12-installment plan exists only on Google Play and only in Brazil. On Monthly and Yearly, cancel whenever you want — access lasts until the end of the paid period; the 12-installment plan is a 12-payment commitment. Firms and partners: <a href="#parceiros">see the program</a>.</p>
   </div>
@@ -395,12 +391,12 @@ document.addEventListener('DOMContentLoaded', function () {
       <details><summary>Can BipView touch my money?</summary><p>No — and that isn't a promise, it's a technical limit. You create a key at the exchange that is <em>read-only</em>. The exchange itself refuses any withdrawal, order or transfer coming from that key. BipView doesn't even ask for another kind.</p></details>
       <details><summary>What if BipView is breached?</summary><p>Your key is encrypted with a data key that is yours alone, protected by a hardware vault. Anyone reaching the database would see unreadable text. And even if they decrypted it, they'd hold a key that only reads.</p></details>
       <details><summary>Do I have to give my seed phrase?</summary><p>Never. For on-chain wallets you give only the public address — the same one already visible in any blockchain explorer.</p></details>
-      <details><summary>Does BipView calculate my taxes?</summary><p>Not at launch: the full tax module belongs to Premium, which comes later. Today the app shows your holdings and, on Pro, the history and the average purchase cost per asset — partial, not for tax purposes. Filing remains yours or your accountant's. On your phone, the Taxes item in the menu leads to Declare Cripto, our filing partner in Brazil; if you hire them, BipView earns a commission.</p></details>
+      <details><summary>Does BipView calculate my taxes?</summary><p>No: BipView does not calculate or file taxes. Today the app shows your holdings and, on Pro, the history and the average purchase cost per asset — partial, not for tax purposes. Filing remains yours or your accountant's. On your phone, the Taxes item in the menu leads to Declare Cripto, our filing partner in Brazil; if you hire them, BipView earns a commission.</p></details>
       <details><summary>Which exchanges and networks can I connect?</summary><p>The main Latin American and global ones, plus the largest on-chain networks. The live list is in the app.</p></details>
       <details><summary>What if the exchange rejects my key?</summary><p>If the exchange rejects the key when you connect, the app tells you the same day, on the exchange screen, and says what to check: the BipView IPs allowed, read-only permission, and the key and secret copied in full. Then just connect again. On your phone, this applies from app version 1.2.3.</p></details>
       <details><summary>What is BipView AI?</summary><p>It's BipView's assistant, in the Android app and in the browser, at app.bipview.com. It reads your account data to answer about your net worth, your wallets and exchanges, and how to use the app. To use it, you confirm your email and accept its terms, which are for people 18 and over. Ready questions don't use the quota; free-form questions have a monthly quota that depends on your plan. It can make mistakes — check the source screen — and it doesn't give investment advice.</p></details>
       <details><summary>Do I have to pay to try it?</summary><p>No. It's 14 days of the TRIAL plan, no card: you already see your combined portfolio, and the Pro features show up calculated and locked, opening when you subscribe. On day 14 you choose: subscribe or stay on the free plan, with 3 sources.</p></details>
-      <details><summary>Can I subscribe in the browser?</summary><p>Yes. At app.bipview.com — on iPhone, on a computer or on Android — you sign in with the same account and subscribe by card, Monthly or Yearly. In the browser you are billed in Brazilian reais, with the same discounts as Google Play. The 12-installment plan is only on Google Play, in Brazil.</p></details>
+      <details><summary>Can I subscribe in the browser?</summary><p>Yes, on a computer and on Android: at app.bipview.com you sign in with the same account and subscribe by card, Monthly or Yearly. In the browser you are billed in Brazilian reais, with the same discounts as Google Play. The 12-installment plan is only on Google Play, in Brazil. In the iPhone app, subscriptions are sold only through the App Store.</p></details>
       <details><summary>How do I cancel?</summary><p>It depends on where you subscribed. On Google Play or the App Store, in the store itself. In the browser, under Profile → View plans, with the “Manage or cancel subscription” button, or with the link in your purchase confirmation email. On Monthly and Yearly, access lasts until the end of the period already paid, and nothing is charged after that; the 12-installment plan is a 12-payment commitment.</p></details>
       <details><summary>Does it work for my firm?</summary><p>Today, each client sees their own holdings in their app; there is no firm dashboard. For volume, <a href="mailto:contato@bipview.com">get in touch</a>.</p></details>
     </div>
@@ -432,7 +428,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.bipview.app&amp;referrer=o%3Dsite-en%26utm_source%3Dsite%26utm_medium%3Dbotao%26utm_campaign%3Dorganico" data-loja="android">Get it on Google Play</a>
       <a class="btn btn-p" href="https://apps.apple.com/br/app/bipview/id6825533328?pt=129654068&amp;ct=site-en&amp;mt=8" data-loja="ios">Download on the App Store</a>
     </div>
-    <p class="txt" style="font-size:14px">Android: on Google Play. iPhone: on the App Store, creating your account or signing in with email and password. Computer or any phone: in your browser, nothing to install — and you can subscribe right there, by card. It's the same account on your phone and on the web. If you created it with Google, you can also sign in with a code sent to your email in the browser and on Android; on iPhone, for now, use the browser.</p>
+    <p class="txt" style="font-size:14px">Android: on Google Play. iPhone: on the App Store, creating your account or signing in with email and password. Computer: in your browser, nothing to install — and you can subscribe right there, by card. It's the same account on your phone and on the web. If you created it with Google, you can also sign in with a code sent to your email in the browser and on Android.</p>
   </div>
 </section>
 

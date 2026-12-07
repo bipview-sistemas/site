@@ -165,6 +165,14 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <!-- /BIPVIEW-MEDICAO -->
+<style>/* 07/12/2026 (MKT S21): o cartao do Premium saiu ate a Apple aprovar a 2.0.0; com dois planos, a grade centraliza */
+.planos{grid-template-columns:repeat(2,minmax(0,380px));justify-content:center}
+@media(max-width:900px){.planos{grid-template-columns:1fr}}
+</style>
+<script>/* 07/12/2026 (MKT S21, pedido do PRODUTO S35 para o reenvio do build 8, regra 3.1.1 da Apple): no iPhone e no iPad
+o site esconde o "Usar no navegador" e o "Baixar na Google Play" (data-loja web e android); fica o da App Store. */
+(function(){var n=navigator,u=n.userAgent||"";if(/iPhone|iPad|iPod/.test(u)||(n.platform==="MacIntel"&&n.maxTouchPoints>1)){document.documentElement.className+=" ios";var s=document.createElement("style");s.textContent='.ios [data-loja="web"],.ios [data-loja="android"]{display:none!important}';document.head.appendChild(s)}})();
+</script>
 
     <link rel="alternate" hreflang="pt" href="https://bipview.com/pt/index.html">
     <link rel="alternate" hreflang="es" href="https://bipview.com/es/index.html">
@@ -368,19 +376,7 @@ document.addEventListener('DOMContentLoaded', function () {
         </ul>
         <a class="btn btn-p" href="#app">Baixar grátis · 14 dias do plano TESTE</a>
       </div>
-      <div class="plano">
-        <div class="nome">Premium</div>
-        <div class="preco">Em breve</div>
-        <div class="anual">o fiscal completo do ano, sem sair do app</div>
-        <ul>
-          <li>Fontes ilimitadas</li>
-          <li>Atualiza 6× ao dia + “Sincronizar agora” a cada 5 min</li>
-          <li>Tudo do Pro</li>
-          <li>Analytics</li>
-          <li>Prioridade em novos conectores</li>
-        </ul>
-        <a class="btn btn-g" href="#app">Comece hoje, grátis</a>
-      </div>
+      <!-- PREMIUM-EM-BREVE fora ate a Apple aprovar a 2.0.0 (07/12/2026, MKT S21, pedido do PRODUTO S35 com o sim do Denis). O cartao guardado: _build/guardado__cartao-premium__2026-12-07.html -->
     </div>
     <p class="planos-nota">Preços em reais. No app do celular, a cobrança é pela loja: Google Play ou App Store; no navegador, é no cartão, em Mensal ou Anualidade. O 12× é só na Google Play. No Mensal e na Anualidade, cancele quando quiser — o acesso continua até o fim do período pago; no 12×, o compromisso é de 12 parcelas. Escritórios e parceiros: <a href="#parceiros">veja o programa</a>.</p>
   </div>
@@ -395,12 +391,12 @@ document.addEventListener('DOMContentLoaded', function () {
       <details><summary>A BipView consegue mexer no meu dinheiro?</summary><p>Não — e não é promessa, é limitação técnica. Você cria na exchange uma chave <em>somente leitura</em>. A própria exchange recusa saque, ordem ou transferência vinda dessa chave. A BipView nem pede outro tipo.</p></details>
       <details><summary>E se a BipView for invadida?</summary><p>Sua chave está cifrada com uma chave de dados só sua, protegida por cofre de hardware. Quem acessasse o banco veria texto ilegível. E, mesmo decifrando, teria uma chave que só lê.</p></details>
       <details><summary>Preciso dar minha frase-seed?</summary><p>Nunca. Para carteiras on-chain você informa só o endereço público — o mesmo que já aparece em qualquer explorador de blockchain.</p></details>
-      <details><summary>A BipView calcula meu imposto?</summary><p>No lançamento, não: o fiscal completo é do Premium, que vem depois. Hoje o app mostra o patrimônio e, no Pro, o histórico e o custo médio de compra por ativo — parcial, não serve para fins fiscais. A declaração continua sendo sua ou do seu contador. No celular, o item Fiscal do menu leva à Declare Cripto, parceira que faz a declaração; se você contratar, a BipView recebe comissão.</p></details>
+      <details><summary>A BipView calcula meu imposto?</summary><p>Não: a BipView não calcula nem declara imposto. Hoje o app mostra o patrimônio e, no Pro, o histórico e o custo médio de compra por ativo — parcial, não serve para fins fiscais. A declaração continua sendo sua ou do seu contador. No celular, o item Fiscal do menu leva à Declare Cripto, parceira que faz a declaração; se você contratar, a BipView recebe comissão.</p></details>
       <details><summary>Quais exchanges e redes dá para conectar?</summary><p>As principais brasileiras e globais, e as maiores redes on-chain. A lista viva está no app.</p></details>
       <details><summary>E se a corretora recusar a minha chave?</summary><p>Se a corretora recusar a chave ao conectar, o app avisa no mesmo dia, na tela da corretora, e diz o que conferir: os IPs da BipView liberados, a permissão só de leitura e a chave e o segredo copiados inteiros. Depois é só conectar de novo. No celular, isso vale a partir da versão 1.2.3 do app.</p></details>
       <details><summary>O que é a IA da BipView?</summary><p>É a assistente da BipView, no app do Android e no navegador, em app.bipview.com. Ela lê os dados da sua conta para responder sobre o seu patrimônio, as suas carteiras e corretoras e o uso do app. Para usar, você confirma o e-mail e aceita o termo dela, que é só para maiores de 18 anos. As perguntas prontas não gastam a cota; as perguntas livres têm uma cota por mês, que depende do plano. Ela pode errar — confira na tela de origem — e não faz recomendação de investimento.</p></details>
       <details><summary>Preciso pagar para testar?</summary><p>Não. São 14 dias do plano TESTE, sem cartão: você já vê o seu patrimônio somado, e o que é do Pro aparece calculado e trancado, e abre quando você assina. No 14º dia você escolhe: assinar ou ficar no plano grátis, com 3 fontes.</p></details>
-      <details><summary>Posso assinar pelo navegador?</summary><p>Pode. Em app.bipview.com — no iPhone, no computador ou no Android — você entra com a mesma conta e assina no cartão, em Mensal ou Anualidade, com os mesmos preços e descontos da Google Play. O 12× é só na Google Play.</p></details>
+      <details><summary>Posso assinar pelo navegador?</summary><p>Pode, no computador e no Android: em app.bipview.com você entra com a mesma conta e assina no cartão, em Mensal ou Anualidade, com os mesmos preços e descontos da Google Play. O 12× é só na Google Play. No app do iPhone, a assinatura é só pela App Store.</p></details>
       <details><summary>Como eu cancelo?</summary><p>Depende de onde você assinou. Na Google Play ou na App Store, pela própria loja. No navegador, em Perfil → Ver planos, no botão “Gerenciar ou cancelar assinatura”, ou pelo link do e-mail de confirmação da compra. No Mensal e na Anualidade, o acesso continua até o fim do período já pago, e nada é cobrado depois; no 12×, o compromisso é de 12 parcelas.</p></details>
       <details><summary>Funciona para o meu escritório?</summary><p>Hoje, cada cliente vê o próprio patrimônio no app dele; não há painel do escritório. Para volume, <a href="mailto:contato@bipview.com">fale conosco</a>.</p></details>
     </div>
@@ -432,7 +428,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.bipview.app&amp;referrer=o%3Dsite-pt%26utm_source%3Dsite%26utm_medium%3Dbotao%26utm_campaign%3Dorganico" data-loja="android">Baixar na Google Play</a>
       <a class="btn btn-p" href="https://apps.apple.com/br/app/bipview/id6825533328?pt=129654068&amp;ct=site-pt&amp;mt=8" data-loja="ios">Baixar na App Store</a>
     </div>
-    <p class="txt" style="font-size:14px">Android: na Google Play. iPhone: na App Store, criando a conta ou entrando com e-mail e senha. Computador ou qualquer celular: no navegador, sem instalar nada — e a assinatura sai ali mesmo, no cartão. É a mesma conta no celular e na web. Quem criou com o Google entra no navegador e no Android também com um código no e-mail; no iPhone, por enquanto, use o navegador.</p>
+    <p class="txt" style="font-size:14px">Android: na Google Play. iPhone: na App Store, criando a conta ou entrando com e-mail e senha. Computador: no navegador, sem instalar nada — e a assinatura sai ali mesmo, no cartão. É a mesma conta no celular e na web. Quem criou com o Google entra no navegador e no Android também com um código no e-mail.</p>
   </div>
 </section>
 
